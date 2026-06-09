@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joseph's Hair Studio · Barbería · Funes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav scrolled" id="nav">
+    <div class="nav-inner">
+      <a href="#inicio" class="nav-logo">
+        <span class="logo-J">J</span><span class="logo-rest">'s</span>
+        <span class="logo-sub">Hair Studio</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#barberos">Equipo</a></li>
+        <li><a href="#horarios">Horarios</a></li>
+        <li><a href="#ubicacion">Ubicación</a></li>
+        <li><a href="#turnos" class="nav-cta">Sacar turno</a></li>
+      </ul>
+      <button class="nav-burger" id="burger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#servicios" class="mm-link">Servicios</a></li>
+      <li><a href="#barberos" class="mm-link">Equipo</a></li>
+      <li><a href="#horarios" class="mm-link">Horarios</a></li>
+      <li><a href="#ubicacion" class="mm-link">Ubicación</a></li>
+      <li><a href="#turnos" class="mm-link mm-cta">Sacar turno</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg">
+      <div class="hero-overlay"></div>
+      <!-- Abstract barbershop pattern -->
+      <div class="hero-pattern"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Funes, Santa Fe</p>
+      <h1 class="hero-title">
+        <em>Joseph's</em>
+        Hair Studio
+      </h1>
+      <p class="hero-sub">Cuidamos tu estilo en equipo.<br>Dos locales en Funes.</p>
+      <a href="#turnos" class="btn-primary">Sacar turno</a>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- RAZOR DIVIDER -->
+  <div class="razor-divider">
+    <div class="razor-line"></div>
+    <svg class="razor-icon" viewBox="0 0 60 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M2 12H10L16 4H44L50 12L44 20H16L10 20L2 12Z" stroke="#C9A84C" stroke-width="1.2" fill="none"/>
+      <path d="M50 12H58" stroke="#C9A84C" stroke-width="1.2"/>
+      <path d="M44 4L40 12L44 20" stroke="#C9A84C" stroke-width="0.8" opacity="0.5"/>
+    </svg>
+    <div class="razor-line"></div>
+  </div>
+
+  <!-- SERVICIOS -->
+  <section class="section" id="servicios">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Lo que hacemos</span>
+        <h2 class="section-title">Servicios</h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">✂</div>
+          <h3>Corte de cabello</h3>
+          <p>Desde clásicos hasta las tendencias más actuales. Técnicas modernas adaptadas a tu estilo.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🪒</div>
+          <h3>Arreglo de barba</h3>
+          <p>Perfilado, degradado y diseño de barba. Productos de primera para un resultado impecable.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">💈</div>
+          <h3>Corte + Barba</h3>
+          <p>El combo completo. Salís renovado de pies a cabeza, o mejor dicho, de barba a puntas.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">👦</div>
+          <h3>Corte infantil</h3>
+          <p>Para los más chicos del equipo. Paciencia y buen trato garantizados.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RAZOR DIVIDER -->
+  <div class="razor-divider">
+    <div class="razor-line"></div>
+    <svg class="razor-icon" viewBox="0 0 60 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M2 12H10L16 4H44L50 12L44 20H16L10 20L2 12Z" stroke="#C9A84C" stroke-width="1.2" fill="none"/>
+      <path d="M50 12H58" stroke="#C9A84C" stroke-width="1.2"/>
+      <path d="M44 4L40 12L44 20" stroke="#C9A84C" stroke-width="0.8" opacity="0.5"/>
+    </svg>
+    <div class="razor-line"></div>
+  </div>
+
+  <!-- BARBEROS -->
+  <section class="section section-dark" id="barberos">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">El equipo</span>
+        <h2 class="section-title">Nuestros barberos</h2>
+      </div>
+      <div class="barbers-grid">
+        <div class="barber-card">
+          <div class="barber-avatar">M</div>
+          <h3>Martín</h3>
+          <p class="barber-role">Fundador & Barbero</p>
+        </div>
+        <div class="barber-card">
+          <div class="barber-avatar">S</div>
+          <h3>Santi</h3>
+          <p class="barber-role">Barbero</p>
+        </div>
+        <div class="barber-card">
+          <div class="barber-avatar">F</div>
+          <h3>Franco</h3>
+          <p class="barber-role">Barbero</p>
+        </div>
+        <div class="barber-card">
+          <div class="barber-avatar">St</div>
+          <h3>Stefano</h3>
+          <p class="barber-role">Barbero</p>
+        </div>
+        <div class="barber-card">
+          <div class="barber-avatar">P</div>
+          <h3>Pedro</h3>
+          <p class="barber-role">Barbero</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RAZOR DIVIDER -->
+  <div class="razor-divider razor-divider-dark">
+    <div class="razor-line"></div>
+    <svg class="razor-icon" viewBox="0 0 60 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M2 12H10L16 4H44L50 12L44 20H16L10 20L2 12Z" stroke="#C9A84C" stroke-width="1.2" fill="none"/>
+      <path d="M50 12H58" stroke="#C9A84C" stroke-width="1.2"/>
+      <path d="M44 4L40 12L44 20" stroke="#C9A84C" stroke-width="0.8" opacity="0.5"/>
+    </svg>
+    <div class="razor-line"></div>
+  </div>
+
+  <!-- HORARIOS -->
+  <section class="section" id="horarios">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Cuándo encontrarnos</span>
+        <h2 class="section-title">Horarios</h2>
+      </div>
+      <div class="hours-grid">
+        <div class="hours-card">
+          <div class="hours-day">Lunes</div>
+          <div class="hours-time">14:15 — 20:30</div>
+          <div class="hours-note">Tarde</div>
+        </div>
+        <div class="hours-card hours-highlight">
+          <div class="hours-day">Martes a Sábado</div>
+          <div class="hours-time">9:00 — 20:30</div>
+          <div class="hours-note">Jornada completa</div>
+        </div>
+        <div class="hours-card hours-closed">
+          <div class="hours-day">Domingo</div>
+          <div class="hours-time">Cerrado</div>
+          <div class="hours-note">Descansamos</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RAZOR DIVIDER -->
+  <div class="razor-divider">
+    <div class="razor-line"></div>
+    <svg class="razor-icon" viewBox="0 0 60 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M2 12H10L16 4H44L50 12L44 20H16L10 20L2 12Z" stroke="#C9A84C" stroke-width="1.2" fill="none"/>
+      <path d="M50 12H58" stroke="#C9A84C" stroke-width="1.2"/>
+      <path d="M44 4L40 12L44 20" stroke="#C9A84C" stroke-width="0.8" opacity="0.5"/>
+    </svg>
+    <div class="razor-line"></div>
+  </div>
+
+  <!-- UBICACION -->
+  <section class="section" id="ubicacion">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Dónde estamos</span>
+        <h2 class="section-title">Dos locales en Funes</h2>
+      </div>
+      <div class="locations-grid">
+        <div class="location-card location-card-map">
+          <div class="location-info-row">
+            <div class="location-number">01</div>
+            <div>
+              <h3>Santa Fe</h3>
+              <p class="location-address">Avenida Santa Fe 1607, Funes</p>
+              <a href="https://maps.google.com/?q=Avenida+Santa+Fe+1607+Funes+Santa+Fe+Argentina" target="_blank" class="location-link">Abrir en Google Maps →</a>
+            </div>
+          </div>
+          <div class="map-embed">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d846.08!2d-60.82468!3d-32.91751!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95b7a9a1e7c9c8cf%3A0xd9bfaf0e6aadb3c2!2sAv.%20Santa%20Fe%201607%2C%20Funes%2C%20Santa%20Fe!5e0!3m2!1ses!2sar!4v1700000001"
+              width="100%" height="260" style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade" title="Local Santa Fe 1607"></iframe>
+          </div>
+        </div>
+        <div class="location-card location-card-map">
+          <div class="location-info-row">
+            <div class="location-number">02</div>
+            <div>
+              <h3>Yrigoyen</h3>
+              <p class="location-address">Hipólito Yrigoyen 2880, Funes</p>
+              <a href="https://maps.google.com/?q=Hipolito+Yrigoyen+2880+Funes+Santa+Fe+Argentina" target="_blank" class="location-link">Abrir en Google Maps →</a>
+            </div>
+          </div>
+          <div class="map-embed">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d846.08!2d-60.81953!3d-32.91921!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95b7a9a1e7c9c8cf%3A0xd9bfaf0e6aadb3c3!2sHip%C3%B3lito%20Yrigoyen%202880%2C%20Funes%2C%20Santa%20Fe!5e0!3m2!1ses!2sar!4v1700000002"
+              width="100%" height="260" style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade" title="Local Hipólito Yrigoyen 2880"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- TURNOS CTA -->
+  <section class="section section-cta" id="turnos">
+    <div class="container">
+      <div class="cta-block">
+        <span class="section-label">¿Listo?</span>
+        <h2 class="cta-title">Reservá tu turno</h2>
+        <p class="cta-sub">Elegí tu barbero, tu horario y listo.<br>Sin vueltas, te hacés un buen corte.</p>
+        <div class="cta-buttons">
+          <button class="btn-primary btn-large" onclick="alert('¡Próximamente! El sistema de turnos estará disponible pronto.')">
+            Reservar turno
+          </button>
+          <a href="https://www.instagram.com/josephs.hairstudio/" target="_blank" class="btn-secondary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            Instagram
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="footer-logo">J's Hair Studio</span>
+          <p>Cortes con continuidad.<br>Cuidamos tu estilo en equipo.</p>
+        </div>
+        <div class="footer-links">
+          <p>Santa Fe 1607, Funes</p>
+          <p>Hipólito Yrigoyen 2880, Funes</p>
+          <a href="https://www.instagram.com/josephs.hairstudio/" target="_blank">@josephs.hairstudio</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Joseph's Hair Studio · Funes, Santa Fe</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
